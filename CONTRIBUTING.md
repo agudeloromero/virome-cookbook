@@ -36,16 +36,17 @@ Episodes are numbered because order matters. Code shared across episodes sits at
 | Topic | The reader's question |
 | --- | --- |
 | `virus-biology` | What is this virus, and how does it work? |
-| `wet-lab-and-sequencing` | How do I get usable data off the bench? |
 | `virus-genomics` | What is in this sequence? |
 | `viromes-and-microbiomes` | What is in this community, and how do its members interact? |
+| `statistics` | Is this difference real? |
+| `data-and-submission` | How do I deposit this so it is still usable in five years? |
 | `computational-skills` | How do I build and run the thing that answers the question? |
 
 A recipe belongs to exactly one topic. If it seems to belong to two, file it under the question the reader is actually asking, and use a tag for the other.
 
 ## Tags
 
-Tags are for anything that cuts across topics. `microbiome` is the main one: a recipe about phage–host interactions in milk is a virome recipe tagged `microbiome`, and so is a recipe about host-read removal that happens to sit in computational skills. Others in use: `blast`, `annotation`, `ai`, `python`, `nextflow`, `hpc`, `literature`.
+Tags are for anything that cuts across topics. `microbiome` is the main one: a recipe about phage–host interactions in milk is a virome recipe tagged `microbiome`, and so is a recipe about host-read removal that happens to sit in computational skills. Others in use: `blast`, `annotation`, `statistics`, `metadata`, `submission`, `ai`, `python`, `nextflow`, `hpc`, `literature`.
 
 Tags live in the README tables. They are not folders, and a recipe is never filed in two places.
 

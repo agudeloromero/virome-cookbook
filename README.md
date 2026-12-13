@@ -17,9 +17,10 @@ Maintained by [Patricia Agudelo-Romero](https://github.com/agudeloromero).
 | Topic | What it covers | Recipes |
 | --- | --- | --- |
 | [Virus biology](topics/virus-biology/) | Taxonomy and naming, genome organisation, replication, host range — the concepts, with no pipeline in sight | 0 |
-| [Wet lab and sequencing](topics/wet-lab-and-sequencing/) | Extraction, library preparation, controls, contamination, platform choice, and what a bench failure looks like in the data | 0 |
 | [Virus genomics](topics/virus-genomics/) | Assembly, completeness, taxonomy assignment, annotation, phage identification, alignment output | 1 |
 | [Viromes and microbiomes](topics/viromes-and-microbiomes/) | Community-level work, where viruses and bacteria are studied together | 0 |
+| [Statistics for virome data](topics/statistics/) | Compositionality, rarefaction, differential abundance, and what you can conclude from a sparse matrix and few samples | 0 |
+| [Data, metadata and submission](topics/data-and-submission/) | What each archive wants, metadata that survives, and what gets a submission rejected | 0 |
 | [Computational skills](topics/computational-skills/) | Pipelines, HPC, reproducibility, apps, and working with AI tools | 1 series |
 
 ## All recipes
