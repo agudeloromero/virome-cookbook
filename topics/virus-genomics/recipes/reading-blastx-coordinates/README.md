@@ -119,12 +119,12 @@ blastx -version
 
 ### Step 2. Build the toy sequences
 
-Run [`scripts/make_toy.py`](../scripts/make_toy.py). It writes three FASTA files into whatever directory you run it from:
+Run [`scripts/make_toy.py`](scripts/make_toy.py). It writes three FASTA files into whatever directory you run it from:
 
 ```bash
-git clone https://github.com/agudeloromero/virus-genomics-cookbook.git
+git clone https://github.com/agudeloromero/virome-cookbook.git
 mkdir -p ~/blastx-exercise && cd ~/blastx-exercise
-python3 ../virus-genomics-cookbook/scripts/make_toy.py
+python3 ../virome-cookbook/topics/virus-genomics/recipes/reading-blastx-coordinates/scripts/make_toy.py
 ```
 
 ```
@@ -286,4 +286,4 @@ DIAMOND blastx uses the same `-outfmt 6` layout and follows the same rules.
 
 ---
 
-← Back to the [cookbook index](../README.md)
+← Back to [virus genomics](../../README.md) · [cookbook index](../../../../README.md)
