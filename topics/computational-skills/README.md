@@ -10,7 +10,6 @@ Nothing standalone yet.
 
 Planned:
 
-- Running an nf-core pipeline against a quarterly HPC allocation without wasting it
 - Making a pipeline reproducible enough that a reviewer could rerun it
 - Wrapping an analysis in a small app so non-specialists can use it
 - Benchmarking a workflow against a commercial platform before you commit to it
